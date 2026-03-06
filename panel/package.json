@@ -1,0 +1,15 @@
+{
+  "name": "stardew-panel",
+  "version": "1.0.0",
+  "description": "Web management panel for Stardew Valley Dedicated Server",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "dockerode": "^4.0.2",
+    "express": "^4.21.1",
+    "socket.io": "^4.8.1"
+  }
+}

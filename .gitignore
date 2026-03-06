@@ -1,0 +1,12 @@
+# Environment (contains Steam credentials!)
+.env
+
+# Persistent data volumes
+data/
+
+# Node.js
+panel/node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
